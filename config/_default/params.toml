@@ -1,33 +1,42 @@
-# --- 全般設定 ---
-[header]
-  layout = "basic" # シンプルなヘッダー
+[hugoblox]
+  schema = "2.0"
 
-[footer]
-  showCopyright = true
-  showThemeAttribution = false # クレジットを消したい場合は false
+  [hugoblox.identity]
+    name = "Hirano Lab"
+    type = "organization"
+    tagline = "Parallel Quantum Chemistry and HPC"
+    description = "Official website of Hirano Lab"
 
-# --- 記事・数式・図解の設定 ---
-[article]
-  showDate = true
-  showViews = false
-  showReadingTime = true
-  math = true      # LaTeX有効化
-  mermaid = true   # Mermaid図解有効化
+  [hugoblox.theme]
+    mode = "system"
+    pack = "default"
 
-# --- プロフィールカードの設定（トップページ用） ---
-[author]
-  name = "Toshiyuki Hirano"
-  image = "img/author.jpg" # assets/img/author.jpg に画像を配置
-  headline = "Associate Professor at Tokyo Metropolitan College of Industrial Technology"
-  bio = "ProteinDF / QCLObot developer. Researching Parallel Quantum Chemistry and HPC."
-  links = [
-    { github = "https://github.com/hiracchi" },
-    { google-scholar = "https://scholar.google.com/..." }, # 任意
-  ]
+  [hugoblox.typography]
+    pack = "academic"
 
-# --- 外観の設定 ---
-[appearance]
-  defaultAppearance = "dark" # 研究者・エンジニアに人気のダークモードをデフォルトに
-  showAppearanceSwitcher = true # ライト/ダークの切り替えボタンを表示
+  [hugoblox.header]
+    enable = true
+    style = "navbar"
+    sticky = true
+    align = "center"
+    search = true
+    theme_toggle = true
+    theme_picker = true
+    language_switcher = true
+
+  [hugoblox.footer]
+    style = "minimal"
+    language_switcher = true
+
+  [hugoblox.content.math]
+    enable = true
+
+  [hugoblox.content.reading_time]
+    enable = true
+
+  [hugoblox.locale]
+    date_format = "2006-01-02"
+    time_format = "15:04"
+    address_format = "ja-jp"
 
 

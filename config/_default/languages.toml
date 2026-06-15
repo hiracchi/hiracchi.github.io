@@ -1,0 +1,31 @@
+[ja]
+  label = "日本語"
+  locale = "ja-jp"
+  weight = 1
+  title = "平野研究室"
+
+  [[ja.menu.main]]
+    name = "研究概要"
+    url = "/#about"
+    weight = 10
+
+  [[ja.menu.main]]
+    name = "プロジェクト"
+    url = "/projects/"
+    weight = 20
+
+[en]
+  label = "English"
+  locale = "en-us"
+  weight = 2
+  title = "Hirano Lab"
+
+  [[en.menu.main]]
+    name = "About"
+    url = "/en/#about"
+    weight = 10
+
+  [[en.menu.main]]
+    name = "Projects"
+    url = "/en/projects/"
+    weight = 20

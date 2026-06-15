@@ -14,6 +14,20 @@ Thumbs.db
 .vscode/
 .idea/
 
+# Node.js依存とログ
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ローカル環境変数
+.env
+.env.*
+
+# Hugoキャッシュ
+.hugo_cache/
+
 # Hugo Modulesのキャッシュ（通常は不要）
 # ただし、go.mod と go.sum は「必ず」コミットしてください
 

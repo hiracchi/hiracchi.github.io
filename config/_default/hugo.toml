@@ -1,9 +1,6 @@
-baseURL = "https://hiracchi.github.io/"
-languageCode = "ja"
-title = "Toshiyuki Hirano's Portfolio"
-theme = ["github.com/nunocoracao/blowfish/v2"]
+title = "Hirano Lab"
 
-[params]
-  colorScheme = "blowfish" # テーマカラー
-  defaultAppearance = "dark" # デフォルトをダークモードに
+[outputs]
+  home = ["HTML", "RSS", "headers", "redirects", "backlinks"]
+  section = ["HTML", "RSS"]
 
