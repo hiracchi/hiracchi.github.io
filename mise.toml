@@ -1,0 +1,7 @@
+[tools]
+hugo = "0.163.2"
+node = "26.3.0"
+go = "1.26.4"
+
+[env]
+HUGO_ENVIRONMENT = "production"

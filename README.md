@@ -6,11 +6,19 @@
 ## ローカル開発
 
 前提:
-- Hugo Extended
-- Node.js 22 以上
+- [mise](https://mise.jdx.dev/) (推奨)
+- または Hugo Extended / Node.js / Go を手動でインストール
+
+開発環境のセットアップ (mise を使う場合):
 
 ```bash
+mise install
 npm install
+```
+
+ローカルサーバーの起動:
+
+```bash
 hugo server -D
 ```
 

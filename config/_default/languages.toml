@@ -14,6 +14,21 @@
     url = "/projects/"
     weight = 20
 
+  [[ja.menu.main]]
+    name = "研究業績"
+    url = "/publication/"
+    weight = 30
+
+  [[ja.menu.main]]
+    name = "お知らせ"
+    url = "/post/"
+    weight = 40
+
+  [[ja.menu.main]]
+    name = "連絡先"
+    url = "/#contact"
+    weight = 50
+
 [en]
   label = "English"
   locale = "en-us"
@@ -29,3 +44,19 @@
     name = "Projects"
     url = "/en/projects/"
     weight = 20
+
+  [[en.menu.main]]
+    name = "Publications"
+    url = "/en/publication/"
+    weight = 30
+
+  [[en.menu.main]]
+    name = "News"
+    url = "/en/post/"
+    weight = 40
+
+  [[en.menu.main]]
+    name = "Contact"
+    url = "/en/#contact"
+    weight = 50
+
