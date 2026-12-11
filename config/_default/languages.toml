@@ -2,16 +2,19 @@
   label = "日本語"
   locale = "ja-jp"
   weight = 1
-  title = "平野研究室"
+  title = "平野 敏行"
+
+  [ja.params.hugoblox.identity]
+    name = "平野 敏行"
 
   [[ja.menu.main]]
-    name = "研究概要"
-    url = "/#about"
+    name = "研究"
+    url = "/#research"
     weight = 10
 
   [[ja.menu.main]]
-    name = "プロジェクト"
-    url = "/projects/"
+    name = "経歴"
+    url = "/#career"
     weight = 20
 
   [[ja.menu.main]]
@@ -20,29 +23,34 @@
     weight = 30
 
   [[ja.menu.main]]
+    name = "講演"
+    url = "/talks/"
+    weight = 40
+
+  [[ja.menu.main]]
     name = "お知らせ"
     url = "/post/"
-    weight = 40
+    weight = 50
 
   [[ja.menu.main]]
     name = "連絡先"
     url = "/#contact"
-    weight = 50
+    weight = 60
 
 [en]
   label = "English"
   locale = "en-us"
   weight = 2
-  title = "Hirano Lab"
+  title = "Toshiyuki Hirano"
 
   [[en.menu.main]]
-    name = "About"
-    url = "/en/#about"
+    name = "Research"
+    url = "/en/#research"
     weight = 10
 
   [[en.menu.main]]
-    name = "Projects"
-    url = "/en/projects/"
+    name = "Career"
+    url = "/en/#career"
     weight = 20
 
   [[en.menu.main]]
@@ -51,12 +59,16 @@
     weight = 30
 
   [[en.menu.main]]
+    name = "Talks"
+    url = "/en/talks/"
+    weight = 40
+
+  [[en.menu.main]]
     name = "News"
     url = "/en/post/"
-    weight = 40
+    weight = 50
 
   [[en.menu.main]]
     name = "Contact"
     url = "/en/#contact"
-    weight = 50
-
+    weight = 60

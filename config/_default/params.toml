@@ -2,17 +2,17 @@
   schema = "2.0"
 
   [hugoblox.identity]
-    name = "Hirano Lab"
-    type = "organization"
+    name = "Toshiyuki Hirano"
+    type = "person"
     tagline = "Parallel Quantum Chemistry and HPC"
-    description = "Official website of Hirano Lab"
+    description = "Research portal of Toshiyuki Hirano (Tokyo Metropolitan College of Industrial Technology)"
 
   [hugoblox.theme]
     mode = "system"
-    pack = "default"
+    pack = "orbital"
 
   [hugoblox.typography]
-    pack = "academic"
+    pack = "plex"
 
   [hugoblox.header]
     enable = true
@@ -21,7 +21,7 @@
     align = "center"
     search = true
     theme_toggle = true
-    theme_picker = true
+    theme_picker = false
     language_switcher = true
 
   [hugoblox.footer]
@@ -32,7 +32,7 @@
     enable = true
 
   [hugoblox.content.reading_time]
-    enable = true
+    enable = false
 
   [hugoblox.locale]
     date_format = "2006-01-02"

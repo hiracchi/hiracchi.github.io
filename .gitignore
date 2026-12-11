@@ -31,3 +31,7 @@ pnpm-debug.log*
 # Hugo Modulesのキャッシュ（通常は不要）
 # ただし、go.mod と go.sum は「必ず」コミットしてください
 
+
+# Hugo のビルド統計（Tailwind のクラス抽出用。ビルド時に生成）
+hugo_stats.json
+.playwright-mcp/

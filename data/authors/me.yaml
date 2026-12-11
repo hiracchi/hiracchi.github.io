@@ -1,0 +1,54 @@
+name:
+  display: Toshiyuki Hirano
+  given: Toshiyuki
+  family: Hirano
+role: Associate Professor
+affiliations:
+  - name: Tokyo Metropolitan College of Industrial Technology
+    url: https://www.metro-cit.ac.jp/
+is_owner: true
+links:
+  - icon: brands/github
+    label: GitHub
+    url: https://github.com/hiracchi
+  - icon: hero/academic-cap
+    label: researchmap
+    url: https://researchmap.jp/hiracchi
+  - icon: brands/orcid
+    label: ORCID
+    url: https://orcid.org/0000-0003-1856-8385
+education:
+  - degree: Ph.D. in Science
+    institution: Graduate School of Science and Technology, Sophia University
+    end: "2003"
+  - degree: M.S.
+    institution: Graduate School of Science and Technology, Sophia University
+    end: "2000"
+  - degree: B.S. in Chemistry
+    institution: Faculty of Science and Technology, Sophia University
+    end: "1998"
+experience:
+  - role: Associate Professor
+    org: Tokyo Metropolitan College of Industrial Technology
+    start: "2025"
+  - role: Assistant Professor
+    org: Institute of Industrial Science, The University of Tokyo
+    start: "2007"
+    end: "2025"
+  - role: Industry-Academia-Government Collaboration Researcher
+    org: Institute of Industrial Science, The University of Tokyo
+    start: "2004"
+    end: "2007"
+  - role: SGI Japan, Ltd.
+    start: "2003"
+    end: "2004"
+bio: |
+  Associate Professor at Tokyo Metropolitan College of Industrial Technology. Ph.D. in Science (Sophia University).
+
+  My main research theme is canonical molecular orbital calculation of proteins, and I develop the large-scale quantum chemistry program "ProteinDF". Recently, I have also been working on chemical reaction simulation on quantum computers.
+
+  **Research interests**: canonical molecular orbital calculation of proteins, quantum chemistry, chemical simulation on quantum computers, high-performance computing
+
+  **Academic societies**: The Chemical Society of Japan, Japan Society for Molecular Science, Japan Society for Theoretical Chemistry, Japan Society for Simulation Technology, Chem-Bio Informatics Society (CBI)
+
+  **Certifications**: First-Class Information Technology Engineer, Network Specialist (National Certification, Japan), Certified Bioinformatics Engineer (Japan)

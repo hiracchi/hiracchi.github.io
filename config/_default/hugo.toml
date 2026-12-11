@@ -1,6 +1,3 @@
-title = "Hirano Lab"
-
 [outputs]
-  home = ["HTML", "RSS", "headers", "redirects", "backlinks"]
+  home = ["HTML", "RSS", "backlinks"]
   section = ["HTML", "RSS"]
-

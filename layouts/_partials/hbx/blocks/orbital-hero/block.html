@@ -1,0 +1,34 @@
+{{/* ヒーロー: 名前・所属・一文・リンクと分子軌道の等値線図 */}}
+{{ $page := .wcPage }}
+{{ $content := .wcBlock.content | default dict }}
+{{ $profile := partial "functions/get_author_profile" (index $content "username" | default "me") }}
+
+<div class="ob-wrap ob-hero">
+  <div class="ob-hero__text">
+    <h1 class="ob-hero__name">
+      {{- with $profile.name_pronunciation -}}
+        <ruby>{{ $profile.title }}<rt>{{ . }}</rt></ruby>
+      {{- else -}}
+        {{ $profile.title }}
+      {{- end -}}
+    </h1>
+    <p class="ob-hero__role">
+      {{ $profile.role }}
+      {{- range $profile.affiliations }}<br>{{ with .url }}<a href="{{ . }}">{{ end }}{{ .name }}{{ with .url }}</a>{{ end }}{{ end }}
+    </p>
+    {{ with index $content "text" }}
+      <div class="ob-hero__lead">{{ . | $page.RenderString }}</div>
+    {{ end }}
+    {{ with $profile.links }}
+      <ul class="ob-hero__links">
+        {{ range . }}
+          {{ $label := .label | default (index (split (replaceRE `^https?://(www\.)?` "" .url) "/") 0) }}
+          <li><a href="{{ .url }}" rel="me noopener">{{ $label }}</a></li>
+        {{ end }}
+      </ul>
+    {{ end }}
+  </div>
+  <figure class="ob-hero__figure" aria-hidden="false">
+    {{ partial "orbital/figure.html" . }}
+  </figure>
+</div>
