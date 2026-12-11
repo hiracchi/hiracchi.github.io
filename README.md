@@ -41,6 +41,7 @@ npx pagefind --site public  # サイト内検索の索引を作成
 	- `data/ja/authors/me.yaml`（日本語で上書き）
 - 研究業績（査読付き論文・会議録・著書）: `content/publication/<slug>/index.{ja,en}.md`（Google Drive の研究業績リストから生成し、DOI と巻号は Crossref で補完）
 - 講演・その他の業績: `content/talks/index.{ja,en}.md`（同じ研究業績リストから生成）
+- 生成の手順: `scripts/README.md`
 
 ヘッダー/フッターの言語スイッチャーは `config/_default/params.toml` で有効化しています。
 

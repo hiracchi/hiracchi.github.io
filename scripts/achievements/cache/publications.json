@@ -1,0 +1,978 @@
+[
+ {
+  "sec": "原著論文",
+  "sub": "査読あり",
+  "text": "H.Takahashi, T.Tomaru, T.Hirano, S.Tahara, F.Sato, \"Grid-based quantum circuit simulation of the hydrogen atom: Coulomb singularity regularization and parameter-selection guidelines\", AIP Advances, 16, 105211 (2026). https://doi.org/10.1063/5.0357248",
+  "year": "2026",
+  "month": "10",
+  "doi": "10.1063/5.0357248",
+  "src": "https://doi.org/10.1063/5.0357248",
+  "authors": "H.Takahashi, T.Tomaru, T.Hirano, S.Tahara, F.Sato",
+  "title": "Grid-based quantum circuit simulation of the hydrogen atom: Coulomb singularity regularization and parameter-selection guidelines",
+  "venue": "AIP Advances, 16, 105211 (2026). https://doi.org/10.1063/5.0357248",
+  "how": "doi",
+  "cr": {
+   "container-title": [
+    "AIP Advances"
+   ],
+   "volume": "16",
+   "issue": "10",
+   "page": null,
+   "article-number": "105211",
+   "type": "journal-article",
+   "publisher": "AIP Publishing",
+   "title": "Grid-based quantum circuit simulation of the hydrogen atom: Coulomb singularity regularization and parameter-selection guidelines"
+  }
+ },
+ {
+  "sec": "原著論文",
+  "sub": "査読あり",
+  "text": "T.Tomaru, H.Takahashi, T.Hirano, S.Tahara , F.Sato,\"Chemical reaction simulator on quantum computers by first quantization—Basic treatment: Theoretical\", AIP Advances, 14, 125306 (2024).",
+  "year": "2024",
+  "month": "12",
+  "doi": "10.1063/5.0239980",
+  "src": "https://pubs.aip.org/aip/adv/article/14/12/125306/3323442/Chemical-reaction-simulator-on-quantum-computers",
+  "authors": "T.Tomaru, H.Takahashi, T.Hirano, S.Tahara , F.Sato",
+  "title": "Chemical reaction simulator on quantum computers by first quantization—Basic treatment: Theoretical",
+  "venue": "AIP Advances, 14, 125306 (2024).",
+  "how": "search(1.00)",
+  "cr": {
+   "container-title": [
+    "AIP Advances"
+   ],
+   "volume": "14",
+   "issue": "12",
+   "page": null,
+   "article-number": "125306",
+   "type": "journal-article",
+   "publisher": "AIP Publishing",
+   "title": "Chemical reaction simulator on quantum computers by first quantization—Basic treatment: Theoretical"
+  }
+ },
+ {
+  "sec": "原著論文",
+  "sub": "査読あり",
+  "text": "H.Takahashi, T.Tomaru, T.Hirano, S.Tahara, F.Sato, \"Chemical Reaction Simulator on Quantum Computers by First Quantization (II)─Basic Treatment: Implementation\", J. Chem. Theory Comput., 20, 9290-9320 (2024).",
+  "year": "2024",
+  "month": "11",
+  "doi": "10.1021/acs.jctc.4c00708",
+  "src": "https://pubs.acs.org/doi/10.1021/acs.jctc.4c00708",
+  "authors": "H.Takahashi, T.Tomaru, T.Hirano, S.Tahara, F.Sato",
+  "title": "Chemical Reaction Simulator on Quantum Computers by First Quantization (II)─Basic Treatment: Implementation",
+  "venue": "J. Chem. Theory Comput., 20, 9290-9320 (2024).",
+  "how": "doi",
+  "cr": {
+   "container-title": [
+    "Journal of Chemical Theory and Computation"
+   ],
+   "volume": "20",
+   "issue": "21",
+   "page": "9290-9320",
+   "article-number": null,
+   "type": "journal-article",
+   "publisher": "American Chemical Society (ACS)",
+   "title": "Chemical Reaction Simulator on Quantum Computers by First Quantization (II)─Basic Treatment: Implementation"
+  }
+ },
+ {
+  "sec": "原著論文",
+  "sub": "査読あり",
+  "text": "佐藤文俊, 平野敏行, \"タンパク質の正準分子軌道計算シミュレーション\", シミュレーション, 42, 115-121 (2023).",
+  "year": "2023",
+  "month": "06",
+  "doi": null,
+  "src": "https://jsst.jp/publication/simulation/archives042/",
+  "authors": "佐藤文俊, 平野敏行",
+  "title": "タンパク質の正準分子軌道計算シミュレーション",
+  "venue": "シミュレーション, 42, 115-121 (2023).",
+  "how": null
+ },
+ {
+  "sec": "原著論文",
+  "sub": "査読あり",
+  "text": "S.Ogawa, H.Shimidzu, K.Fukuda, N.Tsunekawa, T.Hirano, F.Sato, K.Yura, T.Hasunuma, K.Ochi, M.Yamamoto, W.Sakamoto, K.Hashimoto, H.Ogata, T.Kanao, M.Nemoto, K.Inagaki, T.Tamura, \"Multiple mutations in RNA polymerase β-subunit gene (rpoB) in Streptomyces incarnatus NRRL8089 enhance production of antiviral antibiotic sinefungin: modeling rif cluster region by density functional theory\", Bioscience, Biotechnology, and Biochemistry, 85, 1275–1282, (2021) https://doi.org/10.1093/bbb/zbab011",
+  "year": "2021",
+  "month": "05",
+  "doi": "10.1093/bbb/zbab011",
+  "src": "https://academic.oup.com/bbb/article-abstract/85/5/1275/6105261",
+  "authors": "S.Ogawa, H.Shimidzu, K.Fukuda, N.Tsunekawa, T.Hirano, F.Sato, K.Yura, T.Hasunuma, K.Ochi, M.Yamamoto, W.Sakamoto, K.Hashimoto, H.Ogata, T.Kanao, M.Nemoto, K.Inagaki, T.Tamura",
+  "title": "Multiple mutations in RNA polymerase β-subunit gene (rpoB) in Streptomyces incarnatus NRRL8089 enhance production of antiviral antibiotic sinefungin: modeling rif cluster region by density functional theory",
+  "venue": "Bioscience, Biotechnology, and Biochemistry, 85, 1275–1282, (2021) https://doi.org/10.1093/bbb/zbab011",
+  "how": "doi",
+  "cr": {
+   "container-title": [
+    "Bioscience, Biotechnology, and Biochemistry"
+   ],
+   "volume": "85",
+   "issue": "5",
+   "page": "1275-1282",
+   "article-number": null,
+   "type": "journal-article",
+   "publisher": "Informa UK Limited",
+   "title": "Multiple mutations in RNA polymerase β-subunit gene (<i>rpoB</i>) in <i>Streptomyces incarnatus</i> NRRL8089 enhance production of antiviral antibiotic sinefungin: modeling rif cluster region by density functional theory"
+  }
+ },
+ {
+  "sec": "原著論文",
+  "sub": "査読あり",
+  "text": "S.Hattori, S.Vandendriessche, T.Hirano, F.Sato, G.Koeckelberghs, T. Verbiest, K.Ishii, \"Molecular Power Spring: Circular Dichroism Inversion of Polythiophene Aggregates from the Right-Handed Helix to Left-Handed Helix\", J. Phys. Chem. B, 123, 13, 2925–2929 (2019)",
+  "year": "2019",
+  "month": "04",
+  "doi": "10.1021/acs.jpcb.8b11832",
+  "src": "https://pubs.acs.org/doi/10.1021/acs.jpcb.8b11832",
+  "authors": "S.Hattori, S.Vandendriessche, T.Hirano, F.Sato, G.Koeckelberghs, T. Verbiest, K.Ishii",
+  "title": "Molecular Power Spring: Circular Dichroism Inversion of Polythiophene Aggregates from the Right-Handed Helix to Left-Handed Helix",
+  "venue": "J. Phys. Chem. B, 123, 13, 2925–2929 (2019)",
+  "how": "doi",
+  "cr": {
+   "container-title": [
+    "The Journal of Physical Chemistry B"
+   ],
+   "volume": "123",
+   "issue": "13",
+   "page": "2925-2929",
+   "article-number": null,
+   "type": "journal-article",
+   "publisher": "American Chemical Society (ACS)",
+   "title": "Molecular Power Spring: Circular Dichroism Inversion of Polythiophene Aggregates from the Right-Handed Helix to Left-Handed Helix"
+  }
+ },
+ {
+  "sec": "原著論文",
+  "sub": "査読あり",
+  "text": "平野敏行, 佐藤文俊, \"グルコースオキシダーゼにおける活性中心まわりの電子状態\", HPCI Research Report, 3, 11-16 (2018).",
+  "year": "2018",
+  "month": "06",
+  "doi": null,
+  "src": "https://www.hpci-office.jp/annex/resrep/?p=979",
+  "authors": "平野敏行, 佐藤文俊",
+  "title": "グルコースオキシダーゼにおける活性中心まわりの電子状態",
+  "venue": "HPCI Research Report, 3, 11-16 (2018).",
+  "how": null
+ },
+ {
+  "sec": "原著論文",
+  "sub": "査読あり",
+  "text": "江口晴輝, 平野敏行, 佐藤文俊, \"棄却法を用いたタンパク質分子軌道の雲状可視化法の研究\", J. Comput. Chem., J., 17, 189-192 (2018).",
+  "year": "2018",
+  "month": "12",
+  "doi": null,
+  "src": "https://www.jstage.jst.go.jp/article/jccj/17/5/17_2018-0062/_article/-char/ja",
+  "authors": "江口晴輝, 平野敏行, 佐藤文俊",
+  "title": "棄却法を用いたタンパク質分子軌道の雲状可視化法の研究",
+  "venue": "J. Comput. Chem., J., 17, 189-192 (2018).",
+  "how": null
+ },
+ {
+  "sec": "原著論文",
+  "sub": "査読あり",
+  "text": "平野敏行, 佐藤文俊, \"大規模分子設計における電子状態計算法と期待\", 放電研究, 61, 13-18 (2018).",
+  "year": "2018",
+  "month": "09",
+  "doi": null,
+  "src": "http://houden.org/journal/vol61-3.html",
+  "authors": "平野敏行, 佐藤文俊",
+  "title": "大規模分子設計における電子状態計算法と期待",
+  "venue": "放電研究, 61, 13-18 (2018).",
+  "how": null
+ },
+ {
+  "sec": "原著論文",
+  "sub": "査読あり",
+  "text": "M. Sato, A. Kumada, K. Hidaka, T. Hirano, F. Sato, \"Computational study on hole conduction in normal alkanes: anisotropy and effect of dynamic disorder\", Appl. Phys. Lett., 110, 092903, (2017).",
+  "year": "2017",
+  "month": "02",
+  "doi": "10.1063/1.4977509",
+  "src": "https://api.crossref.org/works/10.1063/1.4977509",
+  "authors": "M. Sato, A. Kumada, K. Hidaka, T. Hirano, F. Sato",
+  "title": "Computational study on hole conduction in normal alkanes: anisotropy and effect of dynamic disorder",
+  "venue": "Appl. Phys. Lett., 110, 092903, (2017).",
+  "how": "doi",
+  "cr": {
+   "container-title": [
+    "Applied Physics Letters"
+   ],
+   "volume": "110",
+   "issue": "9",
+   "page": null,
+   "article-number": "092903",
+   "type": "journal-article",
+   "publisher": "AIP Publishing",
+   "title": "Computational study on hole conduction in normal alkanes: Anisotropy and effect of dynamic disorder"
+  }
+ },
+ {
+  "sec": "原著論文",
+  "sub": "査読あり",
+  "text": "佐藤正寛, 熊田亜紀子, 日高邦彦, 平野敏行, 佐藤文俊, \"量子化学計算を用いた液体ヘキサン中正孔移動の検討\", 電気学会論文誌Ａ, 137, 435-441 (2017).",
+  "year": "2017",
+  "month": "07",
+  "doi": null,
+  "src": "https://www.jstage.jst.go.jp/article/ieejfms/137/7/137_435/_article/-char/ja/",
+  "authors": "佐藤正寛, 熊田亜紀子, 日高邦彦, 平野敏行, 佐藤文俊",
+  "title": "量子化学計算を用いた液体ヘキサン中正孔移動の検討",
+  "venue": "電気学会論文誌Ａ, 137, 435-441 (2017).",
+  "how": null
+ },
+ {
+  "sec": "原著論文",
+  "sub": "査読あり",
+  "text": "M. Sato, A. Kumada, K. Hidaka, T. Hirano, F. Sato, \"Quantum chemical calculation of hole transport properties in crystalline polyethylene\", IEEE Transactions on Dielectrics and Electrical Insulation, 23, 3045-3052, (2016).",
+  "year": "2016",
+  "month": "10",
+  "doi": "10.1109/tdei.2016.7736868",
+  "src": "https://ieeexplore.ieee.org/document/7736868/",
+  "authors": "M. Sato, A. Kumada, K. Hidaka, T. Hirano, F. Sato",
+  "title": "Quantum chemical calculation of hole transport properties in crystalline polyethylene",
+  "venue": "IEEE Transactions on Dielectrics and Electrical Insulation, 23, 3045-3052, (2016).",
+  "how": "search(1.00)",
+  "cr": {
+   "container-title": [
+    "IEEE Transactions on Dielectrics and Electrical Insulation"
+   ],
+   "volume": "23",
+   "issue": "5",
+   "page": "3045-3052",
+   "article-number": null,
+   "type": "journal-article",
+   "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+   "title": "Quantum chemical calculation of hole transport properties in crystalline polyethylene"
+  }
+ },
+ {
+  "sec": "原著論文",
+  "sub": "査読あり",
+  "text": "M. Sato, A. Kumada, K. Hidaka, T. Hirano, F. Sato, \"Can classical Marcus theory describe hole transfer in polyethylene?\", IEEE Transactions on Dielectrics and Electrical Insulation, 23, 2978-2984, (2016).",
+  "year": "2016",
+  "month": "10",
+  "doi": "10.1109/tdei.2016.7736861",
+  "src": "https://ieeexplore.ieee.org/document/7736861/",
+  "authors": "M. Sato, A. Kumada, K. Hidaka, T. Hirano, F. Sato",
+  "title": "Can classical Marcus theory describe hole transfer in polyethylene?",
+  "venue": "IEEE Transactions on Dielectrics and Electrical Insulation, 23, 2978-2984, (2016).",
+  "how": "search(1.00)",
+  "cr": {
+   "container-title": [
+    "IEEE Transactions on Dielectrics and Electrical Insulation"
+   ],
+   "volume": "23",
+   "issue": "5",
+   "page": "2978-2984",
+   "article-number": null,
+   "type": "journal-article",
+   "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+   "title": "Can classical marcus theory describe hole transfer in polyethylene?"
+  }
+ },
+ {
+  "sec": "原著論文",
+  "sub": "査読あり",
+  "text": "M. Sato, A. Kumada, K. Hidaka, T. Hirano, F. Sato, \"Computational Study of Excess Electron Mobility in High-Pressure Liquid Benzene\", J. Phys. Chem. C, 120, 16, 8490–8501 jp6b01581 (2016).",
+  "year": "2016",
+  "month": "04",
+  "doi": "10.1021/acs.jpcc.6b01581",
+  "src": "https://pubs.acs.org/doi/10.1021/acs.jpcc.6b01581",
+  "authors": "M. Sato, A. Kumada, K. Hidaka, T. Hirano, F. Sato",
+  "title": "Computational Study of Excess Electron Mobility in High-Pressure Liquid Benzene",
+  "venue": "J. Phys. Chem. C, 120, 16, 8490–8501 jp6b01581 (2016).",
+  "how": "doi",
+  "cr": {
+   "container-title": [
+    "The Journal of Physical Chemistry C"
+   ],
+   "volume": "120",
+   "issue": "16",
+   "page": "8490-8501",
+   "article-number": null,
+   "type": "journal-article",
+   "publisher": "American Chemical Society (ACS)",
+   "title": "Computational Study of Excess Electron Mobility in High-Pressure Liquid Benzene"
+  }
+ },
+ {
+  "sec": "原著論文",
+  "sub": "査読あり",
+  "text": "T. Tamura, N. Tsunekawa, M. Nemoto, K. Inagaki, T. Hirano, F. Sato, \"Molecular evolution of gas cavity in [NiFeSe] hydrogenases resurrected in silico\", Sci. Rep., 6, 19742 (2016).",
+  "year": "2016",
+  "month": "01",
+  "doi": "10.1038/srep19742",
+  "src": "https://www.nature.com/articles/srep19742",
+  "authors": "T. Tamura, N. Tsunekawa, M. Nemoto, K. Inagaki, T. Hirano, F. Sato",
+  "title": "Molecular evolution of gas cavity in [NiFeSe] hydrogenases resurrected in silico",
+  "venue": "Sci. Rep., 6, 19742 (2016).",
+  "how": "doi",
+  "cr": {
+   "container-title": [
+    "Scientific Reports"
+   ],
+   "volume": "6",
+   "issue": "1",
+   "page": null,
+   "article-number": "19742",
+   "type": "journal-article",
+   "publisher": "Springer Science and Business Media LLC",
+   "title": "Molecular evolution of gas cavity in [NiFeSe] hydrogenases resurrected in silico"
+  }
+ },
+ {
+  "sec": "原著論文",
+  "sub": "査読あり",
+  "text": "佐藤正寛, 熊田亜紀子, 日高邦彦, 平野敏行, 佐藤文俊, \"第一原理計算を用いた結晶ポリエチレン中の正孔移動度の評価\", 電気学会論文誌Ａ, 136, 561-567, (2016).",
+  "year": "2016",
+  "month": "09",
+  "doi": null,
+  "src": "https://www.jstage.jst.go.jp/article/ieejfms/136/9/136_561/_article/-char/ja/",
+  "authors": "佐藤正寛, 熊田亜紀子, 日高邦彦, 平野敏行, 佐藤文俊",
+  "title": "第一原理計算を用いた結晶ポリエチレン中の正孔移動度の評価",
+  "venue": "電気学会論文誌Ａ, 136, 561-567, (2016).",
+  "how": null
+ },
+ {
+  "sec": "原著論文",
+  "sub": "査読あり",
+  "text": "居駒幹夫, 高橋英男, 西村勝彦, 平野敏行, 恒川直樹, 佐藤文俊, \"非情報系の学生を対象としたソフトウェア開発演習の設計と改善\", 情報システムと社会環境(IS), 2, 1-8, (2016).",
+  "year": "2016",
+  "month": "08",
+  "doi": null,
+  "src": "http://ipsj-is.jp/is137/",
+  "authors": "居駒幹夫, 高橋英男, 西村勝彦, 平野敏行, 恒川直樹, 佐藤文俊",
+  "title": "非情報系の学生を対象としたソフトウェア開発演習の設計と改善",
+  "venue": "情報システムと社会環境(IS), 2, 1-8, (2016).",
+  "how": null
+ },
+ {
+  "sec": "原著論文",
+  "sub": "査読あり",
+  "text": "T. Hirano, F. Sato, \"A third-generation density-functional-theory-based method for calculating canonical molecular orbitals of large molecules\", Phys. Chem. Chem. Phys., 16, 14496-14503 (2014).",
+  "year": "2014",
+  "month": "07",
+  "doi": "10.1039/c3cp55514c",
+  "src": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&id=24622472",
+  "authors": "T. Hirano, F. Sato",
+  "title": "A third-generation density-functional-theory-based method for calculating canonical molecular orbitals of large molecules",
+  "venue": "Phys. Chem. Chem. Phys., 16, 14496-14503 (2014).",
+  "how": "search(1.00)",
+  "cr": {
+   "container-title": [
+    "Physical Chemistry Chemical Physics"
+   ],
+   "volume": "16",
+   "issue": "28",
+   "page": "14496",
+   "article-number": null,
+   "type": "journal-article",
+   "publisher": "Royal Society of Chemistry (RSC)",
+   "title": "A third-generation density-functional-theory-based method for calculating canonical molecular orbitals of large molecules"
+  }
+ },
+ {
+  "sec": "原著論文",
+  "sub": "査読あり",
+  "text": "K. Chiba, T. Hirano, F. Sato, M. Okamoto, \"Clarification of the role of protein in carbonmonoxy myoglobin by investigating electronic states\", Int. J. Quant. Chem., 113, 2345-2354, (2013).",
+  "year": "2013",
+  "month": "11",
+  "doi": "10.1002/qua.24459",
+  "src": "https://onlinelibrary.wiley.com/doi/10.1002/qua.24459",
+  "authors": "K. Chiba, T. Hirano, F. Sato, M. Okamoto",
+  "title": "Clarification of the role of protein in carbonmonoxy myoglobin by investigating electronic states",
+  "venue": "Int. J. Quant. Chem., 113, 2345-2354, (2013).",
+  "how": "doi",
+  "cr": {
+   "container-title": [
+    "International Journal of Quantum Chemistry"
+   ],
+   "volume": "113",
+   "issue": "21",
+   "page": "2345-2354",
+   "article-number": null,
+   "type": "journal-article",
+   "publisher": "Wiley",
+   "title": "Clarification of the role of protein in carbonmonoxy myoglobin by investigating electronic states"
+  }
+ },
+ {
+  "sec": "原著論文",
+  "sub": "査読あり",
+  "text": "S. Fukui, A. Kajihara, T. Hirano, F. Sato, N. Suzuki, H. Nagao, \"Synthesis and Characterization of Ethylbis(2-pyridylethyl)amineruthenium Complexes and Two Different Types of C-H Bond Cleavage at an Ethylene Arm\", Inorg Chem., 50, 4713-24, (2011).",
+  "year": "2011",
+  "month": "06",
+  "doi": "10.1021/ic101940f",
+  "src": "https://pubs.acs.org/doi/10.1021/ic101940f",
+  "authors": "S. Fukui, A. Kajihara, T. Hirano, F. Sato, N. Suzuki, H. Nagao",
+  "title": "Synthesis and Characterization of Ethylbis(2-pyridylethyl)amineruthenium Complexes and Two Different Types of C-H Bond Cleavage at an Ethylene Arm",
+  "venue": "Inorg Chem., 50, 4713-24, (2011).",
+  "how": "doi",
+  "cr": {
+   "container-title": [
+    "Inorganic Chemistry"
+   ],
+   "volume": "50",
+   "issue": "11",
+   "page": "4713-4724",
+   "article-number": null,
+   "type": "journal-article",
+   "publisher": "American Chemical Society (ACS)",
+   "title": "Synthesis and Characterization of Ethylbis(2-pyridylethyl)amineruthenium Complexes and Two Different Types of C–H Bond Cleavage at an Ethylene Arm"
+  }
+ },
+ {
+  "sec": "原著論文",
+  "sub": "査読あり",
+  "text": "平野敏行, 千葉貢治, 佐藤文俊, \"タンパク質のための全電子密度汎関数法プログラムProteinDF\", 日本シミュレーション学会論文誌, 4, 50-59 (2009).",
+  "year": "2009",
+  "month": "05",
+  "doi": null,
+  "src": "https://www.jstage.jst.go.jp/article/tjsst/1/4/1_4_50/_article/-char/ja",
+  "authors": "平野敏行, 千葉貢治, 佐藤文俊",
+  "title": "タンパク質のための全電子密度汎関数法プログラムProteinDF",
+  "venue": "日本シミュレーション学会論文誌, 4, 50-59 (2009).",
+  "how": null
+ },
+ {
+  "sec": "原著論文",
+  "sub": "査読あり",
+  "text": "K. Chiba, T. Hirano, F. Sato, M. Okamoto, \"A Density Functional Study on Reaction Center Models of Horse Carbonmonoxy Myoglobin – Effect of distal histidine to the electronic states -\", J. Comput. Chem. Jpn, 7, 4, 165–170 (2008) doi:10.2477/jccj.H2011.",
+  "year": "2008",
+  "month": "12",
+  "doi": "10.2477/jccj.H2011",
+  "src": "https://www.jstage.jst.go.jp/article/jccj/7/4/7_H2011/_article/-char/ja",
+  "authors": "K. Chiba, T. Hirano, F. Sato, M. Okamoto",
+  "title": "A Density Functional Study on Reaction Center Models of Horse Carbonmonoxy Myoglobin – Effect of distal histidine to the electronic states -",
+  "venue": "J. Comput. Chem. Jpn, 7, 4, 165–170 (2008) doi:10.2477/jccj.H2011.",
+  "how": "doi",
+  "cr": {
+   "container-title": [
+    "Journal of Computer Chemistry, Japan"
+   ],
+   "volume": "7",
+   "issue": "4",
+   "page": "165-170",
+   "article-number": null,
+   "type": "journal-article",
+   "publisher": "Society of Computer Chemistry Japan",
+   "title": "A Density Functional Study on Reaction Center Models of Horse Heart Carbonmonoxy Myoglobin– Effect of Distal Histidine to the Electronic States –"
+  }
+ },
+ {
+  "sec": "原著論文",
+  "sub": "査読あり",
+  "text": "N. Nishino-Uemura, T. Hirano, F. Sato, \"Study of the quasi-canonical localized orbital method based on protein structures\", J. Chem. Phys., 127, 184106 (2007).",
+  "year": "2007",
+  "month": "11",
+  "doi": "10.1063/1.2786998",
+  "src": "https://api.crossref.org/works/10.1063/1.2786998",
+  "authors": "N. Nishino-Uemura, T. Hirano, F. Sato",
+  "title": "Study of the quasi-canonical localized orbital method based on protein structures",
+  "venue": "J. Chem. Phys., 127, 184106 (2007).",
+  "how": "retry",
+  "cr": {
+   "container-title": [
+    "The Journal of Chemical Physics"
+   ],
+   "volume": "127",
+   "issue": "18",
+   "page": null,
+   "article-number": "184106",
+   "type": "journal-article",
+   "publisher": "AIP Publishing",
+   "title": "Study of the quasicanonical localized orbital method based on protein structures"
+  }
+ },
+ {
+  "sec": "原著論文",
+  "sub": "査読あり",
+  "text": "T. Inaba, N. Tsunekawa, T. Hirano, T. Yoshihiro, H. Kashiwagi, F. Sato, \"Density functional calculation of the electronic structure on insulin hexamer\", Chem. Phys. Lett., 434, 331-335 (2007).",
+  "year": "2007",
+  "month": "02",
+  "doi": "10.1016/j.cplett.2006.12.024",
+  "src": "https://doi.org/10.1016/j.cplett.2006.12.024",
+  "authors": "T. Inaba, N. Tsunekawa, T. Hirano, T. Yoshihiro, H. Kashiwagi, F. Sato",
+  "title": "Density functional calculation of the electronic structure on insulin hexamer",
+  "venue": "Chem. Phys. Lett., 434, 331-335 (2007).",
+  "how": "doi",
+  "cr": {
+   "container-title": [
+    "Chemical Physics Letters"
+   ],
+   "volume": "434",
+   "issue": "4-6",
+   "page": "331-335",
+   "article-number": null,
+   "type": "journal-article",
+   "publisher": "Elsevier BV",
+   "title": "Density functional calculation of the electronic structure on insulin hexamer"
+  }
+ },
+ {
+  "sec": "原著論文",
+  "sub": "査読あり",
+  "text": "S. Fukui, Y. Shimamura, Y. Sunamoto, T. Abe, T. Hirano, T. Oi, H. Nagao, \"cis-trans Geometrical isomerization of bis(2-pyridinecarboxylato) nitorosylruthenium complex accompanying electrochemical one-electron reduction\", Polyhedoron, 26, 4645-4652 (2007).",
+  "year": "2007",
+  "month": "10",
+  "doi": "10.1016/j.poly.2007.04.018",
+  "src": "https://doi.org/10.1016/j.poly.2007.04.018",
+  "authors": "S. Fukui, Y. Shimamura, Y. Sunamoto, T. Abe, T. Hirano, T. Oi, H. Nagao",
+  "title": "cis-trans Geometrical isomerization of bis(2-pyridinecarboxylato) nitorosylruthenium complex accompanying electrochemical one-electron reduction",
+  "venue": "Polyhedoron, 26, 4645-4652 (2007).",
+  "how": "doi",
+  "cr": {
+   "container-title": [
+    "Polyhedron"
+   ],
+   "volume": "26",
+   "issue": "16",
+   "page": "4645-4652",
+   "article-number": null,
+   "type": "journal-article",
+   "publisher": "Elsevier BV",
+   "title": "cis–trans Geometrical isomerization of bis(2-pyridinecarboxylato)nitrosylruthenium complex accompanying electrochemical one-electron reduction"
+  }
+ },
+ {
+  "sec": "原著論文",
+  "sub": "査読あり",
+  "text": "H. Nagao, K. Enomoto, Y. Wakabayashi, G. Komiya, T. Hirano, T. Oi, \"Synthesis of Nitrosylruthenium Complexes Containing 2, 2':6', 2''-Terpyridine by Reactions of Alkoxo Complexes with Acids\", Inorg. Chem., 46, 1431-1439 (2007).",
+  "year": "2007",
+  "month": "02",
+  "doi": "10.1021/ic061644w",
+  "src": "https://pubs.acs.org/doi/10.1021/ic061644w",
+  "authors": "H. Nagao, K. Enomoto, Y. Wakabayashi, G. Komiya, T. Hirano, T. Oi",
+  "title": "Synthesis of Nitrosylruthenium Complexes Containing 2, 2':6', 2''-Terpyridine by Reactions of Alkoxo Complexes with Acids",
+  "venue": "Inorg. Chem., 46, 1431-1439 (2007).",
+  "how": "doi",
+  "cr": {
+   "container-title": [
+    "Inorganic Chemistry"
+   ],
+   "volume": "46",
+   "issue": "4",
+   "page": "1431-1439",
+   "article-number": null,
+   "type": "journal-article",
+   "publisher": "American Chemical Society (ACS)",
+   "title": "Synthesis of Nitrosylruthenium Complexes Containing 2,2‘:6‘,2‘ ‘-Terpyridine by Reactions of Alkoxo Complexes with Acids"
+  }
+ },
+ {
+  "sec": "原著論文",
+  "sub": "査読あり",
+  "text": "T. Hirano, T. Oi, H. Nagao, K. Morokuma, \"Regulation of Geometry around the Ruthenium Center of Bis(2-pyridinecarboxylato) Complexes by the Nitrosyl Moiety: Syntheses, Structures, and Theoretical Studies\", Inorg. Chem., 42, 6575-6583 (2003).",
+  "year": "2003",
+  "month": "10",
+  "doi": "10.1021/ic0344261",
+  "src": "https://api.crossref.org/works/10.1021/ic0344261",
+  "authors": "T. Hirano, T. Oi, H. Nagao, K. Morokuma",
+  "title": "Regulation of Geometry around the Ruthenium Center of Bis(2-pyridinecarboxylato) Complexes by the Nitrosyl Moiety: Syntheses, Structures, and Theoretical Studies",
+  "venue": "Inorg. Chem., 42, 6575-6583 (2003).",
+  "how": "doi",
+  "cr": {
+   "container-title": [
+    "Inorganic Chemistry"
+   ],
+   "volume": "42",
+   "issue": "20",
+   "page": "6575-6583",
+   "article-number": null,
+   "type": "journal-article",
+   "publisher": "American Chemical Society (ACS)",
+   "title": "Regulation of Geometry around the Ruthenium Center of Bis(2-pyridinecarboxylato) Complexes by the Nitrosyl Moiety:  Syntheses, Structures, and Theoretical Studies"
+  }
+ },
+ {
+  "sec": "原著論文",
+  "sub": "査読あり",
+  "text": "H. Nagao, T. Hirano, N. Tsuboya, S. Shiota, M. Mukaida, T. Oi, M. Yamasaki, \"Reactions of acetonitrile coordinated to nitrosylruthenium complex with H2O or CH3OH under mild conditions: Structural Characterization of Imido-type Complexes\", Inorg. Chem., 41, 6267-6273 (2002).",
+  "year": "2002",
+  "month": "12",
+  "doi": "10.1021/ic011241q",
+  "src": "https://api.crossref.org/works/10.1021/ic011241q",
+  "authors": "H. Nagao, T. Hirano, N. Tsuboya, S. Shiota, M. Mukaida, T. Oi, M. Yamasaki",
+  "title": "Reactions of acetonitrile coordinated to nitrosylruthenium complex with H2O or CH3OH under mild conditions: Structural Characterization of Imido-type Complexes",
+  "venue": "Inorg. Chem., 41, 6267-6273 (2002).",
+  "how": "doi",
+  "cr": {
+   "container-title": [
+    "Inorganic Chemistry"
+   ],
+   "volume": "41",
+   "issue": "24",
+   "page": "6267-6273",
+   "article-number": null,
+   "type": "journal-article",
+   "publisher": "American Chemical Society (ACS)",
+   "title": "Reactions of Acetonitrile Coordinated to a Nitrosylruthenium Complex with H<sub>2</sub>O or CH<sub>3</sub>OH under Mild Conditions:  Structural Characterization of Imido-Type Complexes"
+  }
+ },
+ {
+  "sec": "原著論文",
+  "sub": "査読あり",
+  "text": "T. Hirano, M. Kuroda, N. Takeda, M. Hayashi, M. Mukaida, T. Oi, H. Nagao, \"Cis-trans isomerization of {RuNO}6-type nitrosylruthenium complexes containing 2-pyridinecarboxylate and structural characterization of a μ-H3O2 bridged dinuclear nitrosylruthenium complex\", J. Chem. Soc., Dalton Trans., 2158-2162 (2002).",
+  "year": "2002",
+  "month": "05",
+  "doi": "10.1039/b200417h",
+  "src": "https://api.crossref.org/works/10.1039/b200417h",
+  "authors": "T. Hirano, M. Kuroda, N. Takeda, M. Hayashi, M. Mukaida, T. Oi, H. Nagao",
+  "title": "Cis-trans isomerization of {RuNO}6-type nitrosylruthenium complexes containing 2-pyridinecarboxylate and structural characterization of a μ-H3O2 bridged dinuclear nitrosylruthenium complex",
+  "venue": "J. Chem. Soc., Dalton Trans., 2158-2162 (2002).",
+  "how": "doi",
+  "cr": {
+   "container-title": [
+    "Journal of the Chemical Society, Dalton Transactions"
+   ],
+   "volume": null,
+   "issue": "10",
+   "page": "2158-2162",
+   "article-number": null,
+   "type": "journal-article",
+   "publisher": "Royal Society of Chemistry (RSC)",
+   "title": "Cis–trans isomerization of {RuNO}6-type nitrosylruthenium complexes containing 2-pyridinecarboxylate and structural characterization of a µ-H3O2 bridged dinuclear nitrosylruthenium complex"
+  }
+ },
+ {
+  "sec": "原著論文",
+  "sub": "査読あり",
+  "text": "T. Hirano, K. Ueda, M. Mukaida, H. Nagao, T.Oi, \"Reactions of [RuCl2 (NO)(terpy)]+ (terpy = 2,2':6',2''-terpyridine) with mono anions such as NO2-, Br- and N3-, and structural studies on terpyridineruthenium having a nitrosyl ligand\", J. Chem. Soc., Dalton Trans., 2341-2345 (2001).",
+  "year": "2001",
+  "month": "08",
+  "doi": "10.1039/b101546j",
+  "src": "https://researchmap.jp/hiracchi/misc",
+  "authors": "T. Hirano, K. Ueda, M. Mukaida, H. Nagao, T.Oi",
+  "title": "Reactions of [RuCl2 (NO)(terpy)]+ (terpy = 2,2':6',2''-terpyridine) with mono anions such as NO2-, Br- and N3-, and structural studies on terpyridineruthenium having a nitrosyl ligand",
+  "venue": "J. Chem. Soc., Dalton Trans., 2341-2345 (2001).",
+  "how": "search(1.00)",
+  "cr": {
+   "container-title": [
+    "Journal of the Chemical Society, Dalton Transactions"
+   ],
+   "volume": null,
+   "issue": "16",
+   "page": "2341-2345",
+   "article-number": null,
+   "type": "journal-article",
+   "publisher": "Royal Society of Chemistry (RSC)",
+   "title": "Reactions of [RuCl2(NO)(terpy)]+ (terpy = 2,2′ : 6′,2″-terpyridine) with mono anions such as NO2–, Br– and N3–, and structural studies on terpyridineruthenium having a nitrosyl ligand"
+  }
+ },
+ {
+  "sec": "原著論文",
+  "sub": "査読あり",
+  "text": "H. Nagao, D. Ooyama, T. Hirano, H. Naoi, M. Shimada, S. Sasaki, N. Nagao, M. Mukaida, T. Oi, \"Synthesis and characterization of polypyridineruthenium(II) complexes containing a linear ambidentate ligand, NCO- or NCS-, and reaction of isocyanato complexes under acidic conditions\", Inorg. Chim. Acta, 60-66 (2001).",
+  "year": "2001",
+  "month": "08",
+  "doi": "10.1016/S0020-1693(01)00468-6",
+  "src": "https://doi.org/10.1016/S0020-1693(01)00468-6",
+  "authors": "H. Nagao, D. Ooyama, T. Hirano, H. Naoi, M. Shimada, S. Sasaki, N. Nagao, M. Mukaida, T. Oi",
+  "title": "Synthesis and characterization of polypyridineruthenium(II) complexes containing a linear ambidentate ligand, NCO- or NCS-, and reaction of isocyanato complexes under acidic conditions",
+  "venue": "Inorg. Chim. Acta, 60-66 (2001).",
+  "how": "doi",
+  "cr": {
+   "container-title": [
+    "Inorganica Chimica Acta"
+   ],
+   "volume": "320",
+   "issue": "1-2",
+   "page": "60-66",
+   "article-number": null,
+   "type": "journal-article",
+   "publisher": "Elsevier BV",
+   "title": "Synthesis and characterization of polypyridineruthenium(II) complexes containing a linear ambidentate ligand, NCO− or NCS−, and reaction of isocyanato complexes under acidic conditions"
+  }
+ },
+ {
+  "sec": "査読付きプロシーディングス",
+  "sub": null,
+  "text": "T. Hirano, F. Sato, \"Principal Component Analysis of Energies Derived from Canonical Molecular Orbital Calculations of Proteins\", AIP Conference Proceedings, 3269, 020005 (2025).",
+  "year": "2025",
+  "month": "01",
+  "doi": "10.1063/5.0248040",
+  "src": "https://api.crossref.org/works/10.1063/5.0248040",
+  "authors": "T. Hirano, F. Sato",
+  "title": "Principal Component Analysis of Energies Derived from Canonical Molecular Orbital Calculations of Proteins",
+  "venue": "AIP Conference Proceedings, 3269, 020005 (2025).",
+  "how": "doi",
+  "cr": {
+   "container-title": [
+    "AIP Conference Proceedings",
+    "INTERNATIONAL CONFERENCE OF COMPUTATIONAL METHODS IN SCIENCES AND ENGINEERING"
+   ],
+   "volume": "3269",
+   "issue": null,
+   "page": "020005",
+   "article-number": null,
+   "type": "proceedings-article",
+   "publisher": "AIP Publishing",
+   "title": "Principal component analysis of energies derived from canonical molecular orbital calculations of proteins"
+  }
+ },
+ {
+  "sec": "査読付きプロシーディングス",
+  "sub": null,
+  "text": "T. Hirano, F. Sato, \"Study on Analysis Approach of Canonical Molecular Orbital Calculation in Large-scale Molecular System\", AIP Conf. Proc., 3030, 020008 (2024)",
+  "year": "2024",
+  "month": "03",
+  "doi": "10.1063/5.0192921",
+  "src": "https://printorders.aip.org/proceedings/3030",
+  "authors": "T. Hirano, F. Sato",
+  "title": "Study on Analysis Approach of Canonical Molecular Orbital Calculation in Large-scale Molecular System",
+  "venue": "AIP Conf. Proc., 3030, 020008 (2024)",
+  "how": "retry",
+  "cr": {
+   "container-title": [
+    "AIP Conference Proceedings",
+    "INTERNATIONAL CONFERENCE OF COMPUTATIONAL METHODS IN SCIENCES AND ENGINEERING ICCMSE 2022"
+   ],
+   "volume": "3030",
+   "issue": null,
+   "page": "020008",
+   "article-number": null,
+   "type": "proceedings-article",
+   "publisher": "AIP Publishing",
+   "title": "Study on analysis approach of canonical molecular orbital calculation in large-scale molecular system"
+  }
+ },
+ {
+  "sec": "査読付きプロシーディングス",
+  "sub": null,
+  "text": "T. Hirano, F. Sato, \"Theoretical study of the receptor-binding domain of spike protein of SARS-CoV-2 by canonical molecular orbital calculation\", AIP Conference Proceedings, 2611, 020005 (2022).",
+  "year": "2022",
+  "month": "11",
+  "doi": "10.1063/5.0119366",
+  "src": "https://api.crossref.org/works/10.1063/5.0119366",
+  "authors": "T. Hirano, F. Sato",
+  "title": "Theoretical study of the receptor-binding domain of spike protein of SARS-CoV-2 by canonical molecular orbital calculation",
+  "venue": "AIP Conference Proceedings, 2611, 020005 (2022).",
+  "how": "doi",
+  "cr": {
+   "container-title": [
+    "AIP Conference Proceedings",
+    "INTERNATIONAL CONFERENCE OF COMPUTATIONAL METHODS IN SCIENCES AND ENGINEERING ICCMSE 2021"
+   ],
+   "volume": "2611",
+   "issue": null,
+   "page": "020005",
+   "article-number": null,
+   "type": "proceedings-article",
+   "publisher": "AIP Publishing",
+   "title": "Theoretical study of the receptor-binding domain of spike protein of SARS-CoV-2 by canonical molecular orbital calculation"
+  }
+ },
+ {
+  "sec": "査読付きプロシーディングス",
+  "sub": null,
+  "text": "T. Hirano, F. Sato, \"Interaction Energy Analysis Based on Canonical Kohn-Sham Molecular Orbitals Calculation of Protein\", AIP Conference Proceedings, 2343, 020007 (2021).",
+  "year": "2021",
+  "month": "03",
+  "doi": "10.1063/5.0047812",
+  "src": "https://api.crossref.org/works/10.1063/5.0047812",
+  "authors": "T. Hirano, F. Sato",
+  "title": "Interaction Energy Analysis Based on Canonical Kohn-Sham Molecular Orbitals Calculation of Protein",
+  "venue": "AIP Conference Proceedings, 2343, 020007 (2021).",
+  "how": "doi",
+  "cr": {
+   "container-title": [
+    "AIP Conference Proceedings",
+    "INTERNATIONAL CONFERENCE OF COMPUTATIONAL METHODS IN SCIENCES AND ENGINEERING ICCMSE 2020"
+   ],
+   "volume": "2343",
+   "issue": null,
+   "page": "020007",
+   "article-number": null,
+   "type": "proceedings-article",
+   "publisher": "AIP Publishing",
+   "title": "Interaction energy analysis based on canonical Kohn-Sham molecular orbitals calculation of protein"
+  }
+ },
+ {
+  "sec": "査読付きプロシーディングス",
+  "sub": null,
+  "text": "T. Hirano, F. Sato, \"Recent progress of protein canonical molecular orbital calculation by the third generation density functional method\", AIP Conference Proceedings 2186, 030009 (2019).",
+  "year": "2019",
+  "month": "12",
+  "doi": "10.1063/1.5137920",
+  "src": "https://api.crossref.org/works/10.1063/1.5137920",
+  "authors": "T. Hirano, F. Sato",
+  "title": "Recent progress of protein canonical molecular orbital calculation by the third generation density functional method",
+  "venue": "AIP Conference Proceedings 2186, 030009 (2019).",
+  "how": "doi",
+  "cr": {
+   "container-title": [
+    "AIP Conference Proceedings",
+    "PROCEEDINGS OF THE INTERNATIONAL CONFERENCE OF COMPUTATIONAL METHODS IN SCIENCES AND ENGINEERING 2019 (ICCMSE-2019)"
+   ],
+   "volume": "2186",
+   "issue": null,
+   "page": "030009",
+   "article-number": null,
+   "type": "proceedings-article",
+   "publisher": "AIP Publishing",
+   "title": "Recent progress of protein canonical molecular orbital calculation by the third generation density functional method"
+  }
+ },
+ {
+  "sec": "査読付きプロシーディングス",
+  "sub": null,
+  "text": "T. Hirano, F. Sato, \"Study of High-Performance Canonical Molecular Orbitals Calculation for Proteins\", AIP Conference Proceedings, 1906, 030019 (2017).",
+  "year": "2017",
+  "month": "11",
+  "doi": "10.1063/1.5012298",
+  "src": "https://api.crossref.org/works/10.1063/1.5012298",
+  "authors": "T. Hirano, F. Sato",
+  "title": "Study of High-Performance Canonical Molecular Orbitals Calculation for Proteins",
+  "venue": "AIP Conference Proceedings, 1906, 030019 (2017).",
+  "how": "doi",
+  "cr": {
+   "container-title": [
+    "AIP Conference Proceedings"
+   ],
+   "volume": "1906",
+   "issue": null,
+   "page": "030019",
+   "article-number": null,
+   "type": "proceedings-article",
+   "publisher": "Author(s)",
+   "title": "Study of high-performance canonical molecular orbitals calculation for proteins"
+  }
+ },
+ {
+  "sec": "査読付きプロシーディングス",
+  "sub": null,
+  "text": "M. Nakata, T. Hirano, K. Ishimura, \"QuantumChemistry500\", SC14 (2014).",
+  "year": "2014",
+  "month": "11",
+  "doi": null,
+  "src": "https://dblp.org/db/conf/sc/sc2014.html",
+  "authors": "M. Nakata, T. Hirano, K. Ishimura",
+  "title": "QuantumChemistry500",
+  "venue": "SC14 (2014).",
+  "how": null
+ },
+ {
+  "sec": "査読付きプロシーディングス",
+  "sub": null,
+  "text": "T. Hirano, F. Sato, \"Cholesky decomposition method for canonical molecular orbital calculations of proteins\", 31th JSST Annual Conference proc., (2012).",
+  "year": "2012",
+  "month": "09",
+  "doi": null,
+  "src": "https://www.jsst.jp/simulation_news/sn_20130131.html",
+  "authors": "T. Hirano, F. Sato",
+  "title": "Cholesky decomposition method for canonical molecular orbital calculations of proteins",
+  "venue": "31th JSST Annual Conference proc., (2012).",
+  "how": null
+ },
+ {
+  "sec": "査読付きプロシーディングス",
+  "sub": null,
+  "text": "T. Hirano, F. Sato, \"Massively parallel computation strategies for canonical molecular orbital calculations of proteins\", 30th JSST Annual Conference proc., (2011).",
+  "year": "2011",
+  "month": "10",
+  "doi": null,
+  "src": "https://www.jsst.jp/e/JSST2011/",
+  "authors": "T. Hirano, F. Sato",
+  "title": "Massively parallel computation strategies for canonical molecular orbital calculations of proteins",
+  "venue": "30th JSST Annual Conference proc., (2011).",
+  "how": null
+ },
+ {
+  "sec": "査読付きプロシーディングス",
+  "sub": null,
+  "text": "T. Hirano, F. Sato, \"Recommendation of All-Electron Calculation in the Theoretical Study of Polypeptides\", 46th Japanese peptide symp. proc., (2009).",
+  "year": "2009",
+  "month": "11",
+  "doi": null,
+  "src": "https://www.peptide-soc.jp/event/jps/",
+  "authors": "T. Hirano, F. Sato",
+  "title": "Recommendation of All-Electron Calculation in the Theoretical Study of Polypeptides",
+  "venue": "46th Japanese peptide symp. proc., (2009).",
+  "how": null
+ },
+ {
+  "sec": "著書",
+  "sub": null,
+  "text": "T. Hirano, F. Sato, \"Encouragement of Canonical Molecular Orbital Calculations for Proteins\", in Advances in Quantum Science II: Artificial Intelligence, Computational and Experimental Approaches, T. Onishi (Ed.), Springer, Singapore, 2026",
+  "year": "2026",
+  "month": "09",
+  "doi": "10.1007/978-981-95-9721-5_10",
+  "src": "https://link.springer.com/book/9789819597208",
+  "authors": "T. Hirano, F. Sato",
+  "title": "Encouragement of Canonical Molecular Orbital Calculations for Proteins",
+  "venue": "in Advances in Quantum Science II: Artificial Intelligence, Computational and Experimental Approaches, T. Onishi (Ed.), Springer, Singapore, 2026",
+  "how": "search(1.00)",
+  "cr": {
+   "container-title": [
+    "Advances in Quantum Science II"
+   ],
+   "volume": null,
+   "issue": null,
+   "page": "233-266",
+   "article-number": null,
+   "type": "book-chapter",
+   "publisher": "Springer Nature Singapore",
+   "title": "Encouragement of Canonical Molecular Orbital Calculations for Proteins"
+  }
+ },
+ {
+  "sec": "著書",
+  "sub": null,
+  "text": "電気電子・絶縁材料分野における量子化学計算の適用調査専門委員会, \"電気電子・絶縁材料分野における量子化学計算の適用\", 電気学会技術報告, 第1542号(A部門), 2023",
+  "year": "2023",
+  "month": "07",
+  "doi": null,
+  "src": "https://ieej.bookpark.ne.jp/products/ieej-gh1542",
+  "authors": "電気電子・絶縁材料分野における量子化学計算の適用調査専門委員会",
+  "title": "電気電子・絶縁材料分野における量子化学計算の適用",
+  "venue": "電気学会技術報告, 第1542号(A部門), 2023",
+  "how": null
+ },
+ {
+  "sec": "著書",
+  "sub": null,
+  "text": "佐藤文俊, 平野敏行, 西村勝彦, 高橋英男, 恒川直樹, 居駒幹夫, \"ソフトウェア開発実践: 科学技術シミュレーションソフトの設計\", 佐藤文俊, 加藤千幸編, 東京大学出版, 東京 (2015).",
+  "year": "2015",
+  "month": "11",
+  "doi": null,
+  "src": "https://www.utp.or.jp/book/b307123.html",
+  "authors": "佐藤文俊, 平野敏行, 西村勝彦, 高橋英男, 恒川直樹, 居駒幹夫",
+  "title": "ソフトウェア開発実践: 科学技術シミュレーションソフトの設計",
+  "venue": "佐藤文俊, 加藤千幸編, 東京大学出版, 東京 (2015).",
+  "how": null
+ },
+ {
+  "sec": "著書",
+  "sub": null,
+  "text": "上村(西野)典子, 佐藤文俊, 恒川直樹, 西村康幸, 平野敏行, 吉廣保, 甘利真司, 加藤昭史, 小林将人, 田中成典, 中野達也, 福澤薫, 望月祐志, \"プログラムで実践する生体分子量子化学計算－ProteinDF/ABINIT-MPの基礎と応用\", 佐藤文俊, 中野達也, 望月祐志編, 森北出版, 東京 (2008).",
+  "year": "2008",
+  "month": "10",
+  "doi": null,
+  "src": "https://www.morikita.co.jp/books/mid/087911",
+  "authors": "上村(西野)典子, 佐藤文俊, 恒川直樹, 西村康幸, 平野敏行, 吉廣保, 甘利真司, 加藤昭史, 小林将人, 田中成典, 中野達也, 福澤薫, 望月祐志",
+  "title": "プログラムで実践する生体分子量子化学計算－ProteinDF/ABINIT-MPの基礎と応用",
+  "venue": "佐藤文俊, 中野達也, 望月祐志編, 森北出版, 東京 (2008).",
+  "how": null
+ },
+ {
+  "sec": "著書",
+  "sub": null,
+  "text": "佐藤文俊, 恒川直樹, 吉廣保, 平野敏行, 井原直樹, 柏木浩, \"タンパク質密度汎関数法\", 柏木浩監修, 森北出版 , 東京 (2008).",
+  "year": "2008",
+  "month": "05",
+  "doi": null,
+  "src": "https://www.morikita.co.jp/books/mid/024141",
+  "authors": "佐藤文俊, 恒川直樹, 吉廣保, 平野敏行, 井原直樹, 柏木浩",
+  "title": "タンパク質密度汎関数法",
+  "venue": "柏木浩監修, 森北出版 , 東京 (2008).",
+  "how": null
+ },
+ {
+  "sec": "著書",
+  "sub": null,
+  "text": "西村民男, 稲葉亨, 小池聡, 平野敏行, 田原才静, 吉廣保, 西村康幸, 西野典子,佐藤文俊, 柏木浩, \"ProteinDFによるタンパク質量子化学計算事例集\", アドバンスソフト, 東京 (2005).",
+  "year": "2005",
+  "month": "10",
+  "doi": null,
+  "src": "https://www.amazon.co.jp/ProteinDFによるタンパク質量子化学計算事例集-西村-民男/dp/499021434X/ref=sr_1_4?dib=eyJ2IjoiMSJ9.U_GdZrS2k7_6fivuSVPEG7sOQqYj-5TdxhdCy5ccZNo.PxFyvXkB2v-N-HFkUmVbps9UmtX4yxjQDxxgp3lRVsA&dib_tag=se&qid=1787786104&s=books&sr=1-4",
+  "authors": "西村民男, 稲葉亨, 小池聡, 平野敏行, 田原才静, 吉廣保, 西村康幸, 西野典子,佐藤文俊, 柏木浩",
+  "title": "ProteinDFによるタンパク質量子化学計算事例集",
+  "venue": "アドバンスソフト, 東京 (2005).",
+  "how": null
+ }
+]
