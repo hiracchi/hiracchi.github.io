@@ -1,11 +1,11 @@
 ---
-title: "Talks and Other Works"
+title: "Presentations and Talks"
 type: landing
 
 sections:
   - block: cv
     content:
-      heading: "Talks and Other Works"
+      heading: "Presentations and Talks"
       title: "Invited Talks (20)"
       kind: text
       text: |

@@ -1,4 +1,4 @@
-"""parse_list.py の出力から「講演・その他の業績」のページ（content/talks/index.{ja,en}.md）を作る。
+"""parse_list.py の出力から「学会発表・講演等」のページ（content/talks/index.{ja,en}.md）を作る。
 
 使い方: python3 -I gen_talks.py <parse_list.py の出力.json> <content/talks>
 """
@@ -42,7 +42,7 @@ def main():
     outdir = sys.argv[2]
     os.makedirs(outdir, exist_ok=True)
     for lang in ('ja', 'en'):
-        title = '講演・その他の業績' if lang == 'ja' else 'Talks and Other Works'
+        title = '学会発表・講演等' if lang == 'ja' else 'Presentations and Talks'
         lines = ['---', f'title: {q(title)}', 'type: landing', '', 'sections:']
         for n, (key, ja, en) in enumerate(GROUPS):
             rows = [clean(i['text']) for i in items if (i['sec'], i['sub']) == key]

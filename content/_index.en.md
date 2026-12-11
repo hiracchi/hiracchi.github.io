@@ -44,7 +44,7 @@ sections:
       title: Publications
       kind: publications
       count: 5
-      footer: "[All publications](/en/publication/)　[Talks and other works](/en/talks/)"
+      footer: "[All publications](/en/publication/)　[Presentations and talks](/en/talks/)"
 
   - block: cv
     id: software

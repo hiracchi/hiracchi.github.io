@@ -44,7 +44,7 @@ sections:
       title: 研究業績
       kind: publications
       count: 5
-      footer: "[すべての研究業績](/publication/)　[講演・その他の業績](/talks/)"
+      footer: "[すべての研究業績](/publication/)　[学会発表・講演等](/talks/)"
 
   - block: cv
     id: software

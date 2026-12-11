@@ -25,5 +25,5 @@ sections:
       kind: publications
       types: [book, chapter, report]
       count: 999
-      footer: "講演・発表は「[講演・その他の業績](/talks/)」をご覧ください。"
+      footer: "学会発表・講演は「[学会発表・講演等](/talks/)」をご覧ください。"
 ---
