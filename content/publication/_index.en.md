@@ -25,5 +25,5 @@ sections:
       kind: publications
       types: [book, chapter, report]
       count: 999
-      footer: "Talks are listed under [Talks and other works](/en/talks/)."
+      footer: "Presentations and talks are listed under [Presentations and Talks](/en/talks/)."
 ---

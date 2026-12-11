@@ -1,11 +1,11 @@
 ---
-title: "講演・その他の業績"
+title: "学会発表・講演等"
 type: landing
 
 sections:
   - block: cv
     content:
-      heading: "講演・その他の業績"
+      heading: "学会発表・講演等"
       title: "招待講演（20件）"
       kind: text
       text: |
