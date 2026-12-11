@@ -1,19 +1,20 @@
 ---
 title: "ProteinDF"
-summary: "A massively parallel software for canonical molecular orbital calculations of proteins."
+summary: "Canonical Kohn-Sham molecular orbital calculation software for large molecules such as proteins."
 tags:
   - Quantum Chemistry
   - HPC
   - Software
 date: "2026-06-16T00:00:00Z"
 draft: false
+links:
+  - type: code
+    url: "https://github.com/ProteinDF/ProteinDF"
+  - type: site
+    url: "https://proteindf.github.io/ProteinDF/"
 ---
 
-**ProteinDF** is a massively parallel molecular orbital calculation program specifically developed to achieve canonical molecular orbital calculations for large proteins.
+**ProteinDF** is a density functional program that obtains canonical Kohn-Sham molecular orbitals of large molecules such as proteins. It runs on parallel computers.
 
-### Key Features & Technologies
-- **All-Electron Calculations**: Enables highly accurate all-electron Density Functional Theory (DFT) calculations without coarse approximations.
-- **Massively Parallel Algorithms**: Engineered to maximize the performance of large-scale parallel computers and supercomputers.
-- **Biomolecular Scope**: Capable of solving the electronic structures of proteins and nucleic acid complexes exceeding thousands of atoms in a practical time frame.
-
-Our laboratory is currently implementing faster algorithms and porting the software to heterogeneous computing environments (hybrid GPU/CPU systems).
+- Source code: [GitHub](https://github.com/ProteinDF/ProteinDF)
+- Documentation: [proteindf.github.io](https://proteindf.github.io/ProteinDF/)

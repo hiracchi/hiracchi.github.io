@@ -1,0 +1,390 @@
+/*
+  Orbital デザイン: 分子軌道の位相色（正 = 青、負 = 赤）と、CV 形式の静かな組版。
+  独自ブロック orbital-hero / cv と、サイト全体の細部を整える。
+*/
+
+:root {
+  --ob-paper: #fcfcfa;
+  --ob-ink: #1c2430;
+  --ob-graphite: #5b6573;
+  --ob-rule: #dde1e6;
+  --ob-pos: #2b5c8a;
+  --ob-neg: #a8323e;
+  --ob-measure: 40rem;
+}
+
+.dark {
+  --ob-paper: #161b22;
+  --ob-ink: #e3e7ec;
+  --ob-graphite: #a3acb8;
+  --ob-rule: #2c343e;
+  --ob-pos: #8db6de;
+  --ob-neg: #e08a92;
+}
+
+/* ---------- 共通 ---------- */
+
+.ob-wrap {
+  max-width: 62rem;
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+  color: var(--ob-ink);
+}
+
+.ob-wrap a {
+  color: var(--ob-pos);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+  text-decoration-color: color-mix(in srgb, var(--ob-pos) 35%, transparent);
+}
+
+.ob-wrap a:hover {
+  text-decoration-color: currentColor;
+}
+
+.ob-wrap a:focus-visible {
+  outline: 2px solid var(--ob-pos);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/*
+  セクションの上下余白を詰める（既定の 6rem は CV には広すぎる）。
+  HugoBlox の blox-<type> クラスは現行版で正しく生成されないため、中身で判定する。
+*/
+section.hbb-section:has(> .ob-cv) {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+section.hbb-section:has(> .ob-hero) {
+  padding-top: 0;
+  padding-bottom: 1rem;
+}
+
+/* ---------- ヒーロー ---------- */
+
+.ob-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 2.5rem;
+  padding-top: 4.5rem;
+  padding-bottom: 2.5rem;
+}
+
+.ob-hero__name {
+  margin: 0 0 1.25rem;
+  font-size: clamp(2.25rem, 4.6vw, 3.4rem);
+  font-weight: 300;
+  line-height: 1.25;
+  letter-spacing: 0.06em;
+  color: var(--ob-ink);
+}
+
+.ob-hero__name rt {
+  font-size: 0.26em;
+  font-weight: 400;
+  letter-spacing: 0.3em;
+  color: var(--ob-graphite);
+}
+
+.ob-hero__role {
+  margin: 0 0 1.5rem;
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: var(--ob-graphite);
+}
+
+.ob-hero__role a {
+  color: inherit;
+}
+
+.ob-hero__lead {
+  max-width: 30em;
+  margin-bottom: 1.75rem;
+  font-size: 1.05rem;
+  line-height: 1.9;
+}
+
+.ob-hero__lead p {
+  margin: 0;
+}
+
+.ob-hero__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.95rem;
+}
+
+.ob-hero__figure {
+  margin: 0;
+}
+
+/* 等値線の図: 外側ほど淡く、内側ほど濃い */
+/* 図の四辺で等値線が切れて見えないよう、縁を楕円状にぼかす */
+.orbital-figure {
+  display: block;
+  width: 100%;
+  height: auto;
+  -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 62%, transparent 100%);
+  mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 62%, transparent 100%);
+}
+
+.orbital-figure path {
+  fill: none;
+  stroke-width: 1;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+
+.orbital-figure .pos {
+  stroke: var(--ob-pos);
+  opacity: calc(0.3 + var(--lv) * 0.09);
+}
+
+.orbital-figure .neg {
+  stroke: var(--ob-neg);
+  opacity: calc(0.3 + var(--lv) * 0.09);
+}
+
+.orbital-figure .node {
+  stroke: var(--ob-graphite);
+  stroke-dasharray: 2 4;
+  opacity: 0.6;
+}
+
+.orbital-figure .nucleus {
+  fill: var(--ob-ink);
+}
+
+/* ページを開いたときに一度だけ、外側の等値線から順に描く */
+@media (prefers-reduced-motion: no-preference) {
+  .orbital-figure .pos,
+  .orbital-figure .neg {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+    animation: ob-draw 1.6s cubic-bezier(0.3, 0.6, 0.2, 1) forwards;
+    animation-delay: calc(var(--lv) * 90ms);
+  }
+}
+
+@keyframes ob-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* ---------- 一覧ページの見出し ---------- */
+
+.ob-page-title {
+  padding-top: 3.5rem;
+  padding-bottom: 2rem;
+  margin: 0 auto;
+  font-size: clamp(1.75rem, 3.4vw, 2.4rem);
+  font-weight: 300;
+  letter-spacing: 0.06em;
+}
+
+/* ---------- CV 形式のセクション ---------- */
+
+.ob-cv {
+  display: grid;
+  grid-template-columns: 10rem minmax(0, 1fr);
+  gap: 0 2.5rem;
+  padding-top: 1.75rem;
+  padding-bottom: 2.25rem;
+  border-top: 1px solid var(--ob-rule);
+}
+
+.ob-cv__label {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.85;
+  letter-spacing: 0.04em;
+  color: var(--ob-ink);
+}
+
+.ob-cv__body {
+  max-width: var(--ob-measure);
+  font-size: 1rem;
+  line-height: 1.85;
+}
+
+.ob-cv__footer {
+  margin-top: 1rem;
+  font-size: 0.925rem;
+  color: var(--ob-graphite);
+}
+
+.ob-cv__footer p {
+  margin: 0;
+}
+
+/* 本文 */
+.ob-prose > * + * {
+  margin-top: 0.9em;
+}
+
+.ob-prose h3 {
+  margin-top: 1.6em;
+  margin-bottom: 0.2em;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--ob-ink);
+}
+
+.ob-prose h3:first-child {
+  margin-top: 0;
+}
+
+.ob-prose p {
+  margin-bottom: 0;
+}
+
+/* 講演一覧などの箇条書き: 記号を付けず、項目の間を空ける */
+.ob-prose ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ob-prose li {
+  margin: 0 0 0.85rem;
+  line-height: 1.75;
+}
+
+/* 年表 */
+.ob-rows {
+  margin: 0;
+}
+
+.ob-row {
+  display: grid;
+  grid-template-columns: 7rem minmax(0, 1fr);
+  gap: 1.25rem;
+  padding: 0.3rem 0;
+}
+
+.ob-row__when {
+  font-variant-numeric: tabular-nums;
+  color: var(--ob-graphite);
+  white-space: nowrap;
+}
+
+.ob-row__what {
+  margin: 0;
+}
+
+.ob-row__title,
+.ob-row__detail {
+  display: block;
+}
+
+.ob-row__title p,
+.ob-row__detail p {
+  display: inline;
+  margin: 0;
+}
+
+.ob-row__detail {
+  font-size: 0.925rem;
+  color: var(--ob-graphite);
+}
+
+/* 研究業績 */
+.ob-pubs {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ob-pub {
+  margin: 0 0 1.1rem;
+  line-height: 1.75;
+}
+
+.ob-pub__authors,
+.ob-pub__year {
+  color: var(--ob-graphite);
+}
+
+.ob-wrap .ob-pub__title {
+  display: block;
+  color: var(--ob-ink);
+  text-decoration-color: var(--ob-rule);
+}
+
+.ob-wrap .ob-pub__title:hover {
+  color: var(--ob-pos);
+}
+
+.ob-pub__venue {
+  display: block;
+  font-size: 0.925rem;
+  color: var(--ob-graphite);
+}
+
+.ob-pub__venue p {
+  display: inline;
+  margin: 0;
+}
+
+.ob-wrap .ob-pub__doi {
+  font-size: 0.85rem;
+  color: var(--ob-graphite);
+}
+
+/* ---------- HugoBlox の標準テンプレートのページ（論文・お知らせの個別ページ） ---------- */
+
+/* 読み込んでいない 700 の擬似太字を避け、トップページと同じ大きさ・太さに揃える */
+.page-body h1.text-4xl {
+  font-size: clamp(1.6rem, 3vw, 2.1rem);
+  font-weight: 300;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+  color: var(--ob-ink);
+}
+
+.page-body .prose {
+  font-size: 1rem;
+  line-height: 1.85;
+  color: var(--ob-ink);
+}
+
+.page-body .prose :where(h2, h3) {
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+/* ---------- 狭い画面 ---------- */
+
+@media (max-width: 760px) {
+  .ob-hero {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding-top: 3rem;
+  }
+
+  .ob-hero__figure {
+    order: -1;
+    max-width: 22rem;
+  }
+
+  .ob-cv {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .ob-row {
+    grid-template-columns: 5.5rem minmax(0, 1fr);
+    gap: 0.75rem;
+  }
+}

@@ -1,19 +1,20 @@
 ---
 title: "ProteinDF"
-summary: "タンパク質の正準分子軌道計算を可能にする超並列ソフトウェア"
+summary: "タンパク質などの巨大分子を対象とした正準 Kohn-Sham 分子軌道計算プログラム"
 tags:
   - Quantum Chemistry
   - HPC
   - Software
 date: "2026-06-16T00:00:00Z"
 draft: false
+links:
+  - type: code
+    url: "https://github.com/ProteinDF/ProteinDF"
+  - type: site
+    url: "https://proteindf.github.io/ProteinDF/"
 ---
 
-**ProteinDF** は、タンパク質の正準分子軌道計算をスーパーコンピュータ上で高速かつ高精度に実行するために開発されている、超並列分子軌道計算プログラムです。
+**ProteinDF** は、タンパク質などの巨大分子を対象に、正準 Kohn-Sham 分子軌道を求める密度汎関数法プログラムです。並列計算機での実行に対応しています。
 
-### 主な特徴と技術
-- **全電子計算 (All-electron calculations)**: 近似を排した高精度な全電子密度汎関数法（DFT）計算を実現。
-- **超並列アルゴリズム**: 大規模並列コンピュータやスーパーコンピュータの性能を極限まで引き出す設計。
-- **生体分子対応**: 数千原子を超えるタンパク質や核酸複合体の電子状態解析を実用的な時間で完了可能。
-
-本研究室では、さらなる高速化アルゴリズムの実装や、ヘテロジニアス環境（GPU/CPU混在）への移植を進めています。
+- ソースコード: [GitHub](https://github.com/ProteinDF/ProteinDF)
+- ドキュメント: [proteindf.github.io](https://proteindf.github.io/ProteinDF/)

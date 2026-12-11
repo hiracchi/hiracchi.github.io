@@ -1,0 +1,107 @@
+{{/*
+  CV 形式のセクション: 左に見出し、右に内容。
+  content.kind:
+    text         content.text（Markdown）
+    items        content.items: [{when, title, detail, url, email: {user, domain}}]
+                 email を指定すると、アドレスを HTML に完成形で書かず、表示時に組み立てる
+    experience   著者データの experience
+    education    著者データの education
+    publications content.count 件の研究業績（publication セクション）。
+                 content.types で publication_types を絞り込める
+    posts        content.count 件のお知らせ（post セクション）
+  content.footer: 末尾に置く Markdown（「すべて見る」など）
+  content.heading: 一覧ページの先頭に置くページ見出し
+*/}}
+{{ $page := .wcPage }}
+{{ $content := .wcBlock.content | default dict }}
+{{ $kind := index $content "kind" | default "text" }}
+{{ $count := index $content "count" | default 5 }}
+
+{{ with index $content "heading" }}<h1 class="ob-wrap ob-page-title">{{ . }}</h1>{{ end }}
+<div class="ob-wrap ob-cv">
+  <h2 class="ob-cv__label">{{ index $content "title" }}</h2>
+  <div class="ob-cv__body">
+
+  {{ if eq $kind "text" }}
+    <div class="ob-prose">{{ index $content "text" | $page.RenderString }}</div>
+
+  {{ else if in (slice "items" "experience" "education") $kind }}
+    {{ $rows := slice }}
+    {{ if eq $kind "items" }}
+      {{ $rows = index $content "items" }}
+    {{ else }}
+      {{ $profile := partial "functions/get_author_profile" (index $content "username" | default "me") }}
+      {{ range (index $profile $kind) }}
+        {{/* 開始年があれば「開始–終了」、終了が無ければ「開始–」、開始が無ければ終了年のみ */}}
+        {{ $when := printf "%v" (.end | default "") }}
+        {{ with .start }}{{ $when = printf "%v–%v" . ($.wcBlock.content.present | default "") }}{{ end }}
+        {{ if and .start .end }}{{ $when = printf "%v–%v" .start .end }}{{ end }}
+        {{ $rows = $rows | append (dict "when" $when "title" (.role | default .degree) "detail" (.org | default .institution)) }}
+      {{ end }}
+    {{ end }}
+    <dl class="ob-rows">
+      {{ range $rows }}
+        <div class="ob-row">
+          <dt class="ob-row__when">{{ .when }}</dt>
+          <dd class="ob-row__what">
+            {{ with .email }}
+              {{/* JavaScript が無効なときは「user [at] domain」のまま表示される */}}
+              <span class="ob-row__title"><span class="ob-email" data-user="{{ .user }}" data-domain="{{ .domain }}">{{ .user }} [at] {{ .domain }}</span></span>
+              {{ $page.Store.Set "ob_has_email" true }}
+            {{ else }}
+              <span class="ob-row__title">{{ with .url }}<a href="{{ . }}">{{ end }}{{ .title | $page.RenderString }}{{ with .url }}</a>{{ end }}</span>
+            {{ end }}
+            {{ with .detail }}<span class="ob-row__detail">{{ . | $page.RenderString }}</span>{{ end }}
+          </dd>
+        </div>
+      {{ end }}
+    </dl>
+
+  {{ else if eq $kind "publications" }}
+    {{ $pubs := where site.RegularPages "Section" "publication" }}
+    {{ with index $content "types" }}{{ $pubs = where $pubs "Params.publication_types" "intersect" . }}{{ end }}
+    {{ $pubs = first $count $pubs.ByDate.Reverse }}
+    <ol class="ob-pubs">
+      {{ range $pubs }}
+        {{ $pub := partial "functions/resolve_publication" . }}
+        <li class="ob-pub">
+          <span class="ob-pub__authors">{{ delimit .Params.authors ", " }}</span>
+          <span class="ob-pub__year">({{ .Date.Year }})</span>
+          <a class="ob-pub__title" href="{{ .RelPermalink }}">{{ .Title }}</a>
+          {{- with $pub.display }}<span class="ob-pub__venue">{{ . | markdownify }}</span>{{ end }}
+          {{- with .Params.hugoblox.ids.doi }}<a class="ob-pub__doi" href="https://doi.org/{{ . }}">doi:{{ . }}</a>{{ end }}
+        </li>
+      {{ end }}
+    </ol>
+
+  {{ else if eq $kind "posts" }}
+    {{ $posts := first $count (where site.RegularPages "Section" "post").ByDate.Reverse }}
+    <dl class="ob-rows">
+      {{ range $posts }}
+        <div class="ob-row">
+          <dt class="ob-row__when"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006.01.02" }}</time></dt>
+          <dd class="ob-row__what"><a class="ob-row__title" href="{{ .RelPermalink }}">{{ .Title }}</a></dd>
+        </div>
+      {{ end }}
+    </dl>
+  {{ end }}
+
+  {{ with index $content "footer" }}
+    <div class="ob-cv__footer">{{ . | $page.RenderString }}</div>
+  {{ end }}
+  </div>
+</div>
+
+{{/* メールアドレスを組み立ててリンクにする（ページ内で 1 回だけ出力） */}}
+{{ if and ($page.Store.Get "ob_has_email") (not ($page.Store.Get "ob_email_script")) }}
+  {{ $page.Store.Set "ob_email_script" true }}
+  <script>
+    document.querySelectorAll('.ob-email').forEach((el) => {
+      const addr = `${el.dataset.user}@${el.dataset.domain}`;
+      const a = document.createElement('a');
+      a.href = `mailto:${addr}`;
+      a.textContent = addr;
+      el.replaceWith(a);
+    });
+  </script>
+{{ end }}

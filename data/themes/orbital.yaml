@@ -1,0 +1,41 @@
+# 分子軌道の位相色（正 = 青、負 = 赤）を基調にしたテーマ
+hugoblox:
+  meta:
+    format: "hugoblox-theme@1"
+    name: "Orbital"
+    vendor: "hiracchi"
+    version: "1.0.0"
+    license: "MIT"
+    description: "Quiet academic palette based on molecular orbital phase colors"
+
+  type: "dual"
+
+  light:
+    colors:
+      primary: "#2B5C8A"
+      secondary: "#A8323E"
+      neutral: "#5B6573"
+    surfaces:
+      background: "#FCFCFA"
+      foreground: "#1C2430"
+      header:
+        background: "#FCFCFA"
+        foreground: "#1C2430"
+      footer:
+        background: "#FCFCFA"
+        foreground: "#5B6573"
+
+  dark:
+    colors:
+      primary: "#8DB6DE"
+      secondary: "#E08A92"
+      neutral: "#A3ACB8"
+    surfaces:
+      background: "#161B22"
+      foreground: "#E3E7EC"
+      header:
+        background: "#161B22"
+        foreground: "#E3E7EC"
+      footer:
+        background: "#161B22"
+        foreground: "#A3ACB8"
